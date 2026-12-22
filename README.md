@@ -1,22 +1,18 @@
-Linux Fundamentals, Shell Scripting & Git Version Control
+Linux Shell Scripting Project
 
-📌 Project Overview
+Project Overview
 
-This project focuses on Linux fundamentals, essential shell commands, Bash scripting, and Git version control.
+A beginner-level project focused on Linux fundamentals, Bash scripting, essential commands, and basic automation.
 
-It includes basic shell scripts to understand variables, conditions, loops, functions, and disk usage monitoring.
-
-🛠️ Technologies Used
-
+Technologies Used
 - Linux (Ubuntu)
-- Bash Shell Scripting
+- Bash Scripting
 - Git
 - GitHub
-
-📂 Project Structure
-
+- 
+Project Structure
+```text
 linux-shell-scripting/
-│
 ├── hello.sh
 ├── variable.sh
 ├── condition.sh
@@ -24,36 +20,22 @@ linux-shell-scripting/
 ├── while.sh
 ├── function.sh
 └── disk_report.sh
-
-📄 Scripts Description
-
-File Name| Description
-hello.sh| Basic Hello World script
-variable.sh| Working with variables
-condition.sh| Conditional statements
-loop.sh| For loop examples
-while.sh| While loop examples
-function.sh| Bash functions
-disk_report.sh| Disk usage report
-
-▶️ How to Run
-
-bash hello.sh
-bash variable.sh
-bash condition.sh
-bash loop.sh
-bash while.sh
-bash function.sh
-bash disk_report.sh
-
-🎯 Learning Outcomes
-
-- Understanding Linux commands
-- Creating and executing shell scripts
-- Using file permissions with chmod
-- Learning Git commands
-- Managing projects using GitHub
-
-👩‍💻 Author
+```
+Scripts Description
+- hello.sh – Basic shell script
+- variable.sh – Variables
+- condition.sh – If-else conditions
+- loop.sh – For loop
+- while.sh – While loop
+- function.sh – Bash functions
+- disk_report.sh – Disk usage report
+Learning Outcomes
+- Linux commands
+- Bash scripting
+- File permissions
+- Git & GitHub
+Author
 
 Devyani Patil
+
+Linux & DevOps Learner
